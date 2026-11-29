@@ -1,0 +1,527 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+
+:host {
+  display: block;
+  color: #493a3d;
+  font-family: 'DM Sans', sans-serif;
+  background: #fffaf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+a {
+  text-decoration: none;
+}
+
+.migdan-header {
+  min-height: 90px;
+  padding: 15px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 18px #68434b12;
+}
+
+.migdan-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #b98b83;
+  color: #a66e70;
+  font-family: 'Playfair Display', serif;
+  font-size: 30px;
+  border-radius: 50%;
+}
+
+.migdan-logo h1 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 4px;
+  font-size: 25px;
+  margin: 0;
+  color: #80545b;
+}
+
+.migdan-logo small {
+  font-size: 9px;
+  letter-spacing: 3px;
+  color: #a88983;
+}
+
+.migdan-nav {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.migdan-nav a {
+  color: #665256;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.migdan-nav a:hover {
+  color: #b47d82;
+}
+
+.header-button,
+.btn-primary {
+  display: inline-block;
+  background: #a96f78;
+  color: white;
+  padding: 14px 23px;
+  font-size: 11px;
+  letter-spacing: 1.3px;
+  border: 1px solid #a96f78;
+  transition: .3s;
+}
+
+.header-button:hover,
+.btn-primary:hover {
+  background: #85535d;
+  color: white;
+}
+
+.hero {
+  min-height: 590px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #f7eae7;
+}
+
+.hero-content {
+  padding: 100px 10% 90px 13%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.eyebrow {
+  color: #ad7a7c;
+  font-size: 10px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.hero h2,
+.section-heading h2,
+.welcome h2,
+.booking h2,
+.contact-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+  font-size: clamp(34px, 4vw, 54px);
+  line-height: 1.2;
+  color: #65464c;
+}
+
+.hero h2 em,
+.section-heading h2 em,
+.welcome h2 em,
+.booking h2 em,
+.contact-section h2 em {
+  color: #b17a80;
+  font-weight: 500;
+}
+
+.hero-content p {
+  line-height: 1.9;
+  font-size: 14px;
+  color: #77676a;
+  max-width: 460px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.btn-outline {
+  padding: 14px 23px;
+  border: 1px solid #a96f78;
+  color: #865a62;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.hero-image {
+  min-height: 590px;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.welcome,
+.contact-section {
+  text-align: center;
+  padding: 90px 20px;
+  max-width: 850px;
+  margin: auto;
+}
+
+.welcome h2,
+.contact-section h2 {
+  font-size: 40px;
+}
+
+.welcome p,
+.contact-section p {
+  color: #817176;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.section-container {
+  padding: 85px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-heading h2 {
+  font-size: 42px;
+  margin: 12px 0;
+}
+
+.section-heading p {
+  color: #8c797d;
+  font-size: 14px;
+}
+
+.service-grid,
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 23px;
+}
+
+.service-card,
+.product-card {
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 5px 25px #77545a0d;
+  transition: transform .3s;
+}
+
+.service-card:hover,
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.service-card img,
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.service-card div {
+  padding: 20px;
+}
+
+.service-card h3,
+.product-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: #865e65;
+  font-size: 21px;
+}
+
+.service-card p,
+.product-card p {
+  font-size: 13px;
+  line-height: 1.8;
+  color: #897a7e;
+}
+
+.products-section {
+  background: #f9efed;
+}
+
+.product-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.product-card {
+  padding-bottom: 15px;
+  text-align: center;
+}
+
+.product-card h3 {
+  margin: 20px 10px 5px;
+}
+
+.product-card p {
+  padding: 0 15px;
+}
+
+.center-button {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.booking {
+  background: linear-gradient(#65474bba, #65474bba),
+    url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1400') center/cover;
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+}
+
+.booking h2 {
+  color: white;
+}
+
+.booking h2 em {
+  color: #f0c8c9;
+}
+
+.booking p {
+  max-width: 600px;
+  margin: 20px auto 30px;
+  line-height: 1.9;
+}
+
+.booking .eyebrow {
+  color: #f1d1d1;
+}
+
+.admin-access {
+  background: #f6eeec;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.admin-access h3 {
+  font-family: 'Playfair Display', serif;
+  color: #80545b;
+}
+
+.admin-access p {
+  color: #897a7e;
+  font-size: 13px;
+}
+
+.admin-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.admin-links a {
+  color: #95666e;
+  font-size: 13px;
+  text-decoration: underline;
+}
+
+.migdan-footer {
+  background: #674a50;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.migdan-footer h2 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 6px;
+  font-size: 30px;
+  margin-bottom: 0;
+}
+
+.migdan-footer p {
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.migdan-footer small {
+  color: #e8ced0;
+  font-size: 11px;
+}
+
+@media (max-width: 900px) {
+  .migdan-header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .migdan-nav {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-content {
+    padding: 65px 8%;
+  }
+
+  .hero-image {
+    min-height: 350px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .service-grid,
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .migdan-nav {
+    gap: 12px;
+  }
+
+  .migdan-nav a {
+    font-size: 12px;
+  }
+
+  .hero h2 {
+    font-size: 38px;
+  }
+
+  .hero-image {
+    min-height: 280px;
+  }
+
+  .section-container {
+    padding: 60px 6%;
+  }
+}
+
+/* FORMULARIO DE RESERVAS */
+
+.booking {
+  padding: 90px 20px;
+}
+
+.reservation-form {
+  max-width: 650px;
+  margin: 35px auto 0;
+  padding: 35px;
+  background: #fffaf8;
+  color: #493a3d;
+  text-align: left;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px #24121630;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  color: #80545b;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #e5ceca;
+  border-radius: 6px;
+  background: white;
+  color: #493a3d;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #a96f78;
+  box-shadow: 0 0 0 3px #a96f7820;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.reservation-submit {
+  width: 100%;
+  cursor: pointer;
+  font-weight: 700;
+  border-radius: 5px;
+}
+
+.reservation-submit:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.form-note {
+  display: block;
+  color: #897a7e;
+  text-align: center;
+  margin-top: 18px;
+  line-height: 1.6;
+}
+
+/* PRODUCTOS */
+
+.product-card strong {
+  display: block;
+  color: #a96f78;
+  font-size: 19px;
+  margin-top: 12px;
+  margin-bottom: 12px;
+}
+
+.product-card img {
+  transition: transform .4s;
+}
+
+.product-card:hover img {
+  transform: scale(1.04);
+}
+
+@media (max-width: 550px) {
+  .reservation-form {
+    padding: 22px 16px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
