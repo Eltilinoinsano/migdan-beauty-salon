@@ -24,6 +24,7 @@ import {
 export class AppComponent {
    title = 'MIGDAN BEAUTY SALON';
  fechaMinima = new Date().toLocaleDateString('en-CA');
+
   reserva = {
     nombre: '',
     telefono: '',

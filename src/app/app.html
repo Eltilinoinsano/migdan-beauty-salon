@@ -273,7 +273,7 @@
           type="date"
           name="fecha"
           [(ngModel)]="reserva.fecha"
-          [min]="(new Date()).toISOString().split('T')[0]"
+          [min]="fechaMinima"
           required>
       </div>
 
