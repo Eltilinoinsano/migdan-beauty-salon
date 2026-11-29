@@ -34,11 +34,11 @@ jobs:
 
       - name: Build Angular
         run: npx ng build --base-href /migdan-beauty-salon/
-
+        
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: dist/examen-3-tienda/browser
+          path: dist/mi-tienda
 
   deploy:
     environment:
